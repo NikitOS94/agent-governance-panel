@@ -1,0 +1,6 @@
+[["timestamp","original","statuscode","mimetype","digest","length"],
+["20240105120000","https://www.example-market.test/robots.txt","200","text/plain","AAAA1111","512"],
+["20240320083000","https://www.example-market.test/robots.txt","200","text/plain","BBBB2222","530"],
+["20240702101500","https://www.example-market.test/robots.txt","200","text/plain","CCCC3333","610"],
+["20241115090000","https://www.example-market.test/robots.txt","200","text/plain","DDDD4444","640"],
+["20250210110000","https://www.example-market.test/robots.txt","200","text/plain","EEEE5555","700"]]

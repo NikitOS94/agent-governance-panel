@@ -1,0 +1,336 @@
+# Platforms in the pilot panel and the public documents tracked for each.
+#
+# Document types
+#   terms            consumer terms of service / user agreement
+#   developer_terms  developer, API or data-access terms
+#   robots           robots.txt (one or more hosts)
+#   ai_policy        AI-, agent-, automation- or bot-specific policy pages
+#
+# Every entry is a canonical public URL. Entries marked `verify: true` are
+# plausible but were not opened when this file was written (URLs move, help-
+# centre IDs change): check them before a collection run, and record the final
+# URL. `open_terms_archive` gives the service name and collection used by
+# agp.ota; these names are also best guesses unless stated otherwise.
+#
+# owner = owner in the pilot period (Oct 2026). Ownership can change over the
+# panel (e.g. Twitter -> X Corp -> xAI), so code the owner per half-year in the
+# coding sheet, not from this file.
+
+version: 1
+as_of: "2026-10-18"
+
+platforms:
+
+  # ---------------------------------------------------------------- marketplaces
+  amazon:
+    name: Amazon
+    owner: Amazon.com, Inc.
+    sector: marketplace
+    terms:
+      - url: https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909000
+        verify: true
+        note: Conditions of Use & Sale (UK)
+      - url: https://www.amazon.com/gp/help/customer/display.html?nodeId=508088
+        note: Conditions of Use (US)
+    developer_terms:
+      - url: https://developer-docs.amazon.com/sp-api/docs/amazon-services-api-developer-agreement
+        verify: true
+        note: Selling Partner API developer agreement
+    robots:
+      - https://www.amazon.co.uk/robots.txt
+      - https://www.amazon.com/robots.txt
+    ai_policy:
+      - url: https://kdp.amazon.com/en_US/help/topic/G200672390
+        verify: true
+        note: KDP content guidelines (AI-generated content disclosure)
+    open_terms_archive: {service: Amazon, collection: contrib}
+
+  ebay:
+    name: eBay
+    owner: eBay Inc.
+    sector: marketplace
+    terms:
+      - url: https://www.ebay.co.uk/help/policies/member-behaviour-policies/user-agreement?id=4259
+        verify: true
+        note: User Agreement (UK)
+      - url: https://www.ebay.com/help/policies/member-behavior-policies/user-agreement?id=4259
+        note: User Agreement (US); Feb 2026 version addresses buy-for-me agents
+    developer_terms:
+      - url: https://developer.ebay.com/join/api-license-agreement
+        verify: true
+    robots:
+      - https://www.ebay.co.uk/robots.txt
+      - https://www.ebay.com/robots.txt
+    open_terms_archive: {service: eBay, collection: contrib}
+
+  etsy:
+    name: Etsy
+    owner: Etsy, Inc.
+    sector: marketplace
+    terms: https://www.etsy.com/legal/terms-of-use
+    developer_terms: https://www.etsy.com/legal/api
+    robots: https://www.etsy.com/robots.txt
+    ai_policy:
+      - url: https://www.etsy.com/legal/creativity
+        verify: true
+        note: Creativity Standards ("Designed by" / AI disclosure)
+      - url: https://www.etsy.com/llms.txt
+        verify: true
+    open_terms_archive: {service: Etsy, collection: contrib}
+
+  walmart:
+    name: Walmart
+    owner: Walmart Inc.
+    sector: marketplace
+    terms:
+      - url: https://www.walmart.com/help/article/walmart-com-terms-of-use/3b75080af40340d6bbd596f116fae5a0
+        verify: true
+    developer_terms:
+      - url: https://developer.walmart.com/terms-of-use
+        verify: true
+    robots: https://www.walmart.com/robots.txt
+    open_terms_archive: {service: Walmart, collection: contrib}
+
+  shopify:
+    name: Shopify
+    owner: Shopify Inc.
+    sector: merchant infrastructure
+    terms: https://www.shopify.com/legal/terms
+    developer_terms: https://www.shopify.com/legal/api-terms
+    robots:
+      - https://www.shopify.com/robots.txt
+    ai_policy:
+      - url: https://www.shopify.com/legal/aup
+        note: Acceptable Use Policy
+      - url: https://shopify.dev/docs/agents
+        verify: true
+        note: agentic commerce / UCP developer docs
+    open_terms_archive: {service: Shopify, collection: contrib}
+
+  booking:
+    aliases: [Booking]
+    name: Booking.com
+    owner: Booking Holdings Inc.
+    sector: travel marketplace
+    terms: https://www.booking.com/content/terms.html
+    developer_terms:
+      - url: https://developers.booking.com/
+        verify: true
+        note: Connectivity / Demand API portal; terms linked from here
+    robots: https://www.booking.com/robots.txt
+    open_terms_archive: {service: Booking.com, collection: contrib}
+
+  # ---------------------------------------------------------------- social
+  reddit:
+    name: Reddit
+    owner: Reddit, Inc.
+    sector: social
+    terms: https://redditinc.com/policies/user-agreement
+    developer_terms:
+      - https://redditinc.com/policies/developer-terms
+      - https://redditinc.com/policies/data-api-terms
+    robots: https://www.reddit.com/robots.txt
+    ai_policy:
+      - url: https://support.reddithelp.com/hc/en-us/articles/26410290525844-Public-Content-Policy
+        verify: true
+        note: Public Content Policy (May 2024)
+      - url: https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy
+        verify: true
+    open_terms_archive: {service: Reddit, collection: contrib}
+
+  linkedin:
+    name: LinkedIn
+    owner: Microsoft Corporation
+    sector: social / professional
+    terms: https://www.linkedin.com/legal/user-agreement
+    developer_terms: https://legal.linkedin.com/api-terms-of-use
+    robots: https://www.linkedin.com/robots.txt
+    ai_policy:
+      - url: https://www.linkedin.com/help/linkedin/answer/a5538339
+        verify: true
+        note: data for generative AI improvement
+    open_terms_archive: {service: LinkedIn, collection: contrib}
+
+  meta:
+    aliases: [Facebook, Instagram, WhatsApp]
+    name: Meta (Facebook, Instagram, WhatsApp)
+    owner: Meta Platforms, Inc.
+    sector: social
+    terms:
+      - https://www.facebook.com/terms.php
+      - url: https://help.instagram.com/581066165581870
+        verify: true
+        note: Instagram Terms of Use
+      - url: https://www.whatsapp.com/legal/business-solution-terms
+        verify: true
+        note: WhatsApp Business Solution Terms (Jan 2026 general-purpose AI chatbot ban)
+    developer_terms: https://developers.facebook.com/terms/
+    robots:
+      - https://www.facebook.com/robots.txt
+      - https://www.instagram.com/robots.txt
+    ai_policy:
+      - url: https://www.facebook.com/apps/site_scraping_tos_terms.php
+        note: Automated Data Collection Terms
+      - url: https://business.whatsapp.com/policy
+        verify: true
+    open_terms_archive: {service: Facebook, collection: contrib}
+
+  x:
+    aliases: [Twitter]
+    name: X
+    owner: xAI (X Corp.)
+    sector: social
+    terms: https://x.com/en/tos
+    developer_terms: https://developer.x.com/en/developer-terms/agreement-and-policy
+    robots:
+      - https://x.com/robots.txt
+      - https://twitter.com/robots.txt
+    ai_policy:
+      - url: https://help.x.com/en/rules-and-policies/x-automation
+        note: automation rules
+    open_terms_archive: {service: X, collection: contrib}
+
+  tiktok:
+    name: TikTok
+    owner: ByteDance Ltd.
+    sector: social / commerce
+    terms:
+      - https://www.tiktok.com/legal/page/eea/terms-of-service/en
+      - https://www.tiktok.com/legal/page/us/terms-of-service/en
+    developer_terms:
+      - url: https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en
+        verify: true
+    robots: https://www.tiktok.com/robots.txt
+    ai_policy:
+      - url: https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content
+        verify: true
+        note: AI-generated content labels
+    open_terms_archive: {service: TikTok, collection: contrib}
+
+  # ---------------------------------------------------------------- media & content
+  youtube:
+    name: YouTube
+    owner: Alphabet Inc. (Google)
+    sector: video
+    terms: https://www.youtube.com/t/terms
+    developer_terms:
+      - https://developers.google.com/youtube/terms/api-services-terms-of-service
+      - https://developers.google.com/youtube/terms/developer-policies
+    robots: https://www.youtube.com/robots.txt
+    ai_policy:
+      - url: https://support.google.com/youtube/answer/1311392
+        note: YouTube channel monetization policies (inauthentic content)
+      - url: https://support.google.com/youtube/answer/15509945
+        verify: true
+        note: third-party AI training opt-in for creators
+    open_terms_archive: {service: YouTube, collection: contrib}
+
+  spotify:
+    name: Spotify
+    owner: Spotify Technology S.A.
+    sector: audio streaming
+    terms: https://www.spotify.com/uk/legal/end-user-agreement/
+    developer_terms:
+      - https://developer.spotify.com/terms
+      - https://developer.spotify.com/policy
+    robots:
+      - https://www.spotify.com/robots.txt
+      - https://open.spotify.com/robots.txt
+    ai_policy:
+      - url: https://support.spotify.com/uk/article/platform-rules/
+        verify: true
+    open_terms_archive: {service: Spotify, collection: contrib}
+
+  deezer:
+    name: Deezer
+    owner: Deezer S.A.
+    sector: audio streaming
+    terms: https://www.deezer.com/legal/cgu
+    developer_terms:
+      - url: https://developers.deezer.com/termsofuse
+        verify: true
+    robots: https://www.deezer.com/robots.txt
+    ai_policy:
+      - url: https://www.deezer.com/legal/ai-training
+        verify: true
+        note: AI training statement (Oct 2024); exact path unconfirmed
+    open_terms_archive: {service: Deezer, collection: contrib}
+
+  substack:
+    name: Substack
+    owner: Substack Inc.
+    sector: newsletters
+    terms: https://substack.com/tos
+    robots: https://substack.com/robots.txt
+    ai_policy:
+      - url: https://substack.com/content
+        verify: true
+        note: content guidelines
+    open_terms_archive: {service: Substack, collection: contrib}
+
+  guardian:
+    aliases: [Guardian]
+    name: The Guardian
+    owner: Guardian Media Group (Scott Trust)
+    sector: news publisher
+    terms: https://www.theguardian.com/help/terms-of-service
+    developer_terms:
+      - url: https://www.theguardian.com/open-platform/terms-and-conditions
+        verify: true
+    robots: https://www.theguardian.com/robots.txt
+    ai_policy:
+      - url: https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai
+        verify: true
+
+  ft:
+    aliases: [FT]
+    name: Financial Times
+    owner: Nikkei Inc.
+    sector: news publisher
+    terms:
+      - url: https://help.ft.com/legal-privacy/terms-and-conditions/
+        verify: true
+    robots: https://www.ft.com/robots.txt
+
+  bbc:
+    name: BBC
+    owner: British Broadcasting Corporation
+    sector: public service broadcaster
+    terms: https://www.bbc.co.uk/usingthebbc/terms
+    robots:
+      - https://www.bbc.co.uk/robots.txt
+      - https://www.bbc.com/robots.txt
+    ai_policy:
+      - url: https://www.bbc.co.uk/supplying/working-with-us/ai-principles/
+        verify: true
+
+  # ---------------------------------------------------------------- context cases
+  cloudflare:
+    name: Cloudflare (context)
+    owner: Cloudflare, Inc.
+    sector: infrastructure / bot management
+    terms: https://www.cloudflare.com/website-terms/
+    robots: https://www.cloudflare.com/robots.txt
+    ai_policy:
+      - url: https://blog.cloudflare.com/signed-agents/
+        note: signed agents / Web Bot Auth (28 Aug 2025)
+      - url: https://developers.cloudflare.com/bots/concepts/bot/verified-bots/
+        verify: true
+      - url: https://contentsignals.org/
+        verify: true
+        note: Content Signals Policy for robots.txt
+
+  google_search:
+    aliases: [Google]
+    name: Google Search (context)
+    owner: Alphabet Inc. (Google)
+    sector: search
+    terms: https://policies.google.com/terms
+    developer_terms: https://developers.google.com/terms
+    robots: https://www.google.com/robots.txt
+    ai_policy:
+      - url: https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers
+        note: documents Google-Extended
+      - url: https://policies.google.com/terms/generative-ai/use-policy
+        note: Generative AI Prohibited Use Policy
+    open_terms_archive: {service: Google, collection: contrib}

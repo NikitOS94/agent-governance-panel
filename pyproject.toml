@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-governance-panel"
+version = "0.1.0"
+description = "Data collection and coding tools for a panel of how digital platforms govern AI agents (Wayback CDX, Open Terms Archive, robots.txt, Krippendorff's alpha)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Nick Zhuchkov" }]
+keywords = ["platform governance", "AI agents", "terms of service", "robots.txt", "Wayback Machine", "content analysis", "Krippendorff's alpha"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Sociology",
+]
+dependencies = [
+  "requests>=2.31",
+  "pandas>=2.0",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.urls]
+Repository = "https://github.com/NikitOS94/agent-governance-panel"
+
+[project.scripts]
+agp-collect = "agp.collect:main"
+agp-reliability = "agp.reliability:main"
+agp-robots = "agp.robots:main"
+agp-diff = "agp.diff:main"
+agp-schema = "agp.schema:main"
+
+[tool.setuptools]
+packages = ["agp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Collected data and caches (re-creatable; may be large)
+data/*
+!data/pilot_2026/
+.agp_cache/
+*.cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
