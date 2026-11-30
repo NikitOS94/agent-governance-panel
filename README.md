@@ -194,14 +194,29 @@ MIT. See [LICENSE](LICENSE).
 `data/pilot_2026/` holds the pilot that motivates the project: 20 platforms × 4 roles.
 
 - `codebook_v1.md` and `codebook_v2.md`: the codebook used for coding, and the revision made after adjudication (minimum search protocol, monetisation values, instrument precedence, rule for "prior written permission" clauses).
-- `coder1.csv`, `coder2.csv`: two blind coding passes under the codebook.
+- `coder1.csv`, `coder2.csv`: two blind coding passes under codebook v1, made by two different large language models in separate sessions.
 - `consensus_adjudicated.csv`: the data after adjudication; every disagreement was resolved against the cited sources (reasons in `note`).
 - `consensus.csv`: the final data after a source check of every coded cell (October 2026); changes and reasons are listed in `verification_log.md`.
 
-Agreement between the two passes, a check on the stability of the coding procedure: 70% raw agreement on `permission`, Krippendorff's α 0.62 (nominal) and 0.91 (ordinal, coded cells only, order block < admit_on_terms < tolerate < open). Reproduce with:
+### Agreement between the two passes
+
+Agreement is reported as a check on the stability of the coding procedure, not as agreement between independent coders (both passes followed the same written procedure).
+
+| Variable | Raw agreement | Krippendorff's α |
+|---|---|---|
+| `permission` | 70% | 0.62 nominal; 0.91 ordinal (coded cells only, order block < admit_on_terms < tolerate < open) |
+| `monetisation` | 62.5% | 0.22 nominal |
+| `instrument` | 65% | 0.53 nominal |
+
+The passes disagreed on at least one variable in 45 of the 80 cells, giving 82 variable-level disagreements. On adjudication, 59 were codebook gaps (codebook v1 did not settle the case), 16 were missed evidence (one pass had not found a source the other had) and 7 were differences of interpretation. The codebook was revised to v2 accordingly (minimum search protocol, monetisation values, instrument precedence, rule for "prior written permission" clauses). Reproduce with:
 
 ```
 python -m agp.reliability data/pilot_2026/coder1.csv data/pilot_2026/coder2.csv --var permission monetisation instrument
 ```
 
-The main study will add an independent second coder.
+### Headline counts (from `consensus.csv`, proxy role)
+
+- 17 of the 20 platforms run their own agent in the proxy role.
+- 9 platforms block outside proxy agents, and all 9 run their own.
+
+The main study will add an independent human second coder, and full coding of the larger panel will begin only once Krippendorff's α reaches at least 0.70.
