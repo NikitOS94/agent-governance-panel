@@ -31,6 +31,7 @@ ATTRIBUTION_ONLY = {
     "Financial Times": "admit_on_terms",  # OpenAI licence: attributed summaries, paid
     "Google Search": "admit_on_terms",  # Grounding with Google Search, display reqs, paid
     "X": "admit_on_terms",              # Developer Agreement display terms, attribution, paid API
+    "Amazon": "admit_on_terms",         # Associates agent terms (14 Apr 2026): product content with links back, free
 }
 
 # Check B: blocks resting only on general clauses (role, platform)
@@ -41,6 +42,7 @@ GENERAL_CLAUSE_BLOCKS = {
     ("proxy", "TikTok"), ("substitute", "TikTok"),
     ("proxy", "Walmart"), ("proxy", "The Guardian"),
     ("substitute", "Etsy"), ("substitute", "Substack"),
+    ("proxy", "Reddit"), ("synthetic_participant", "The Guardian"),
 }
 
 

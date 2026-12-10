@@ -177,3 +177,22 @@ Three independent reviews (language and consistency; academic and institutional 
 - References: Cutolo and Kenney title corrected (strategies, not uncertainties) and DOI added; uncited EBU and BBC entry removed; Hadfield and Koh and Shahidi et al. now give the published NBER volume (University of Chicago Press, 2026) with pages; subtitles restored (Doty and Glick; Gioia et al.); NeurIPS pages and DOI for Longpre et al.; authors noted for the ABA and FindLaw pieces; court opinion URL described as the district-docket copy; DOIs added to nine articles; six characterisations of the literature toned down to match the cited works (Eisenmann et al.; Karhu et al.; Hadfield and Koh; Cusumano et al.; Chan et al.; Eaton et al.).
 - Language: 53 items (serial commas, abbreviations defined at first use, number style, quotation marks, dangling modifier, tense).
 - Data: Amazon overlay evidence date set to the Forrester post (17 Mar 2026); Meta synthetic-participant note updated (rate cards of 15 Oct 2026, Türkiye, EEA charge dates). No code changed in this iteration.
+
+## 13. Iteration 9: persona panel of five blind LLM coders (11 Dec 2026)
+
+The 32 cells not covered by the two earlier blind passes were coded by five LLM persona coders (one model, five professional stances: platform-strategy researcher, technology lawyer, trust and safety lead, web-measurement researcher, sceptical replication reviewer), each with codebook v2.1, the same instructions, a fresh session and no access to the data, the paper, the repository or each other. A shared search budget cut the first round short; every persona finished its incomplete cells in a second round run one at a time, so all 32 cells received the full minimum search protocol (except where a page could not be fetched; logged). Kit, sheets, logs and analysis: `persona_panel/`.
+
+Results (permission): agreement among the five 44% of cells, nominal alpha 0.53 [0.37, 0.67]; monetisation 0.60, instrument 0.51. Majority code versus data: 75% agreement, nominal alpha 0.66; ordinal alpha 1.00 on cells where both are determinate (no directional disagreement).
+
+Adjudication against the documents behind the majority codes led to seven recodes:
+- Cloudflare overlay: n.a. -> admit on terms (own remote MCP servers inside Claude and other clients, 1 May 2025).
+- Cloudflare synthetic participant: n.a. -> admit on terms (temporary accounts provisioned for agents, 19 Jun 2026).
+- Guardian synthetic participant: n.a. -> block (comment accounts exist; terms s.3 bar any bot on the site for any purpose without written approval; generic clause).
+- FT and BBC synthetic participant: n.a. -> unclear (comment accounts exist; no rule found).
+- Amazon overlay: unclear -> admit on terms (Associates Program Agent Terms, 14 Apr 2026).
+- Reddit proxy: unclear -> block (User Agreement of 1 Jul 2026, s.7; builder policy does not admit agents in users' accounts).
+Kept: eBay overlay (panel split 2-2-1). Open point for v2.2: whether an approval-based API route admits agents acting for users (Reddit's and Meta's proxy cells were read both ways).
+
+Counts now: 80 cells, 14 unclear, no n.a., 66 determinate; block 32, admit on terms 24, open 8, tolerate 2. Table 2, Table 3 (check B adds Reddit proxy and the Guardian synthetic participant), Figure 1, Appendix A (note n), abstract, revision note, Sections 4.4, 5.1, 5.2, 5.3, 5.6, 5.7 and 7.3 updated in both the working paper and the conference version.
+
+Follow-up consistency check (independent reviewer, 11 Dec 2026): all counts recomputed from the CSV match both versions. Fixes applied: revision-note syntax (Walmart's recode belongs to the earlier passes), leftover n.a. wording in captions and Sections 4.1, 4.2 and 5.2, ordinal alpha computed on 15 (not 18) cells, the Reddit proxy recode stated as going against the panel majority, the AOM limitation on shared models, the Appendix A date. Check A now also treats Amazon's Associates agent terms (product content displayed with links back) as attribution-only display: row A becomes overlay 0/0/4/6 (10) and substitute 11/1/8/0; every admitted substitute cell still requires payment, attribution or both.
