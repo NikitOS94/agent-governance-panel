@@ -1,0 +1,56 @@
+id,url,status,page_date,match_outlet,match_date,match_subject,problem,suggested_fix
+B3-001,https://www.pymnts.com/?p=4026479,redirect,2026-07-31,yes,yes,yes,WordPress ?p= shortlink instead of the canonical article URL.,https://www.pymnts.com/news/artificial-intelligence/2026/amazon-completes-50-billion-dollar-investment-openai/
+B3-002,https://recommender-systems.com/news/2025/10/13/spotify-and-its-recommender-system-has-landed-inside-chatgpt-for-some/,ok,2025-10-13,yes,yes,yes,,
+B3-003,https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy,ok,2026-10-05 (last updated),yes,yes,yes,,
+B3-004,https://www.retailbrew.com/stories/2026/02/10/amazon-ceo-says-shoppers-will-choose-retailers-over-third-party-ai-platforms,ok,2026-02-10,yes,yes,yes,,
+B3-005,https://routenote.com/blog/deezer-sign-ai-training-statement-the-1st-music-streamer/,ok,2024-10-30,yes,yes,yes,,
+B3-006,https://www.scl.org/cma-imposes-new-conduct-requirement-on-google-search-under-the-dmcc-act/,ok,2026-06-05,yes,yes,yes,,
+B3-007,https://seekingalpha.com/pr/19729932-openai-reddit-teaming-in-deal-that-will-bring-reddits-content-to-chatgpt,ok,2024-05-17,partly,yes,yes,"Page carries an Associated Press news story syndicated on Seeking Alpha, not a press release; label '(press release)' is inaccurate.","Seeking Alpha (17 May 2024), syndicating Associated Press: 'OpenAI, Reddit teaming in deal that will bring Reddit's content to ChatGPT'; or cite the AP original / OpenAI-Reddit announcement."
+B3-008,https://www.shopifreaks.com/shopify-amazon-block-agentic-ai-bots-and-begin-the-war/,ok,2025-07-21,yes,yes,yes,,
+B3-009,https://www.shopifreaks.com/reddit-weighs-cutting-off-googles-ai-access-as-its-60m-a-year-licensing-deal-nears-renewal-and-search-traffic-collapses,ok,2026-07-22,yes,yes,yes,,
+B3-010,https://www.shopifreaks.com/walmart-makes-a-second-attempt-at-shopping-with-openai-with-the-launch-of-a-chatgpt-app/,ok,2026-03-23,yes,yes,yes,,
+B3-011,https://www.shopifreaks.com/ebay-bans-unapproved-agentic-shopping-bots-from-its-platform-set-stage-for-more-partnerships/,ok,2026-01-26 (modified 2026-01-28),yes,yes,yes,,
+B3-012,https://www.shopifreaks.com/amazon-sunsets-its-rufus-chatbot-and-launches-alexa-for-shopping/,ok,2026-05-18,yes,yes,yes,Date given only as month; exact date is available.,Shopifreaks (18 May 2026)
+B3-013,https://www.shopify.com/news/ai-commerce-at-scale,ok,2026-01-11,yes,yes,yes,Title in entry follows the URL slug; page headline is 'The agentic commerce platform: Shopify connects any merchant to every AI conversation'.,"Use page headline: 'The agentic commerce platform: Shopify connects any merchant to every AI conversation' (Shopify News, 11 Jan 2026)"
+B3-014,https://www.shopify.com/legal/terms-agentic-storefronts,ok,2026-10-06 (last updated),yes,yes,yes,,
+B3-015,https://siliconangle.com/2026/01/06/amazons-ai-agents-spark-backlash-retailers-listing-products-without-knowledge/,ok,2026-01-06 (modified 2026-01-07),yes,yes,yes,,
+B3-016,https://skift.com/2025/11/17/google-is-building-agentic-travel-booking/,ok,2025-11-17 (metadata modified 2026-05-11),yes,yes,yes,,
+B3-017,https://spectrumnews1.com/ca/la/technology/2024/04/05/meta-rolls-out-new-labeling-system-for-ai-generated-content,ok,2024-04-05,yes,yes,yes,,
+B3-018,https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/,ok,2025-09-25 (metadata modified 2026-07-09),yes,yes,yes,,
+B3-019,https://www.spotify.com/us/legal/user-guidelines/,ok,no date on page,yes,n/a (entry gives read date only),yes,,
+B3-020,https://support.substack.com/hc/en-us/articles/50834026608916,ok,2026-07-05 (edited_at; updated_at 2026-10-28),yes,yes,yes,,
+B3-021,https://support.substack.com/hc/en-us/articles/20382615953556,ok,2026-07-08 (edited_at; updated_at 2026-10-28),yes,yes,yes,,
+B3-022,https://substack.com/robots.txt,ok,n/a,yes,n/a,yes,,
+B3-023,https://techcrunch.com/?p=2808675,redirect,2024-07-15,yes,yes,yes,WordPress ?p= shortlink instead of canonical URL.,https://techcrunch.com/2024/07/15/deezer-chases-spotify-and-amazon-music-with-its-own-ai-playlist-generator/
+B3-024,https://techcrunch.com/2024/12/16/youtube-will-let-creators-opt-out-of-third-party-ai-training,redirect,2024-12-16,yes,yes,yes,URL slug ('opt-out-of') is not canonical and redirects; headline says 'opt in'.,https://techcrunch.com/2024/12/16/youtube-will-let-creators-opt-out-into-third-party-ai-training/ (title: 'YouTube will now let creators opt in to third-party AI training')
+B3-025,https://techcrunch.com/2026/10/21/while-amazon-blocks-ai-agents-walmart-rolls-out-the-welcome-mat/,ok,2026-10-21,yes,yes,yes,,
+B3-026,https://techcrunch.com/?p=3192047,redirect,2026-11-24,yes,yes,yes,WordPress ?p= shortlink instead of canonical URL.,https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/
+B3-027,https://techcrunch.com/2026/08/31/instagram-puts-new-limits-on-undisclosed-ai-profiles/,ok,2026-08-31,yes,yes,yes,,
+B3-028,https://techcrunch.com/2026/05/05/etsy-launches-its-app-within-chatgpt-as-it-continues-its-ai-push/,ok,2026-05-05,yes,yes,yes,,
+B3-029,https://techcrunch.com/2025/10/06/openai-launches-apps-inside-of-chatgpt/,ok,2025-10-06,yes,yes,yes,,
+B3-030,https://techcrunch.com/2026/10/06/the-next-hurdle-for-ai-agents-getting-websites-to-let-them-in/,ok,2026-10-06,yes,yes,yes,,
+B3-031,https://www.techrepublic.com/article/news-meta-muse-ai-agent-us-launch/,ok,2026-09-09,yes,yes,yes,,
+B3-032,https://the-decoder.com/cloudflare-replaces-its-blanket-ai-bot-block-with-granular-controls-for-search-training-and-agent-crawlers/,ok,2026-07-06,yes,yes,yes,,
+B3-033,https://www.thekeyword.co/news/tiktok-ads-mcp-connectors,ok,2026-10-06,yes,yes,yes,,
+B3-034,https://www.theregister.com/2025/12/04/eu_probes_meta_whatsapp_ai/,ok,2025-12-04,yes,yes,yes,,
+B3-035,https://www.thurrott.com/?p=333392,redirect,2026-03-05,yes,yes,yes,WordPress ?p= shortlink instead of canonical URL.,https://www.thurrott.com/cloud/333392/ai-chatbots-can-come-back-to-whatsapp-if-they-pay
+B3-036,https://ads.tiktok.com/business/en/blog/tiktok-symphony-ai-creative-suite,ok,2026-11-08,yes,yes (entry already notes the 8 Nov 2026 redating),yes,,
+B3-037,https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-content?lang=en-GB,ok,2025-11-24,yes,yes,yes,,
+B3-038,https://www.tiktok.com/community-guidelines/en/integrity-authenticity,ok,"unclear (fetched copy shows 'Last updated March 2023', likely stale cache)",yes,unclear,yes,"Version date could not be confirmed on the page itself; a third-party tracker (ConductAtlas) records a Community Guidelines version effective 24 Sep 2026, consistent with the entry.",
+B3-039,https://tomsguide.com/ai/google-gemini/youtube-music-extension-coming-to-google-gemini-how-it-works,ok,2024-05-06,yes,no (entry says date unverified),yes,Date marked 'unverified' but page is dated 6 May 2024; URL lacks www.,Tom's Guide (6 May 2024); https://www.tomsguide.com/ai/google-gemini/youtube-music-extension-coming-to-google-gemini-how-it-works
+B3-040,https://unite.ai/tiktok-unveils-buy-direct-checkout-and-ai-shopping-assistant,redirect,2026-10-05,yes,yes,yes,"Non-canonical URL (no www, no trailing slash) redirects.",https://www.unite.ai/tiktok-unveils-buy-direct-checkout-and-ai-shopping-assistant/
+B3-041,https://www.valueaddedresource.net/ebay-bans-ai-agents-updates-arbitration-user-agreement-feb-2026/,ok,2026-01-21 (updated 2026-01-24),yes,yes,yes,Date given only as month; exact date is available.,"Value Added Resource (21 Jan 2026, updated 24 Jan 2026)"
+B3-042,https://www.verdict.co.uk/bbc-in-talks-to-sell-archive-to-tech-companies-as-ai-training-data/,ok,2024-03-21,yes,yes,yes,Date given only as month; exact date is available.,Verdict (21 Mar 2024)
+B3-043,https://voicebot.ai/2024/03/25/financial-times-launches-generative-ai-chatbot-for-subscribers-powered-by-anthropics-claude-3-llm/,ok,2024-03-25,yes,yes,yes,,
+B3-044,https://corporate.walmart.com/news/2026/01/11/walmart-and-google-turn-ai-discovery-into-effortless-shopping-experiences,ok,2026-01-11,yes,yes,yes,,
+B3-045,https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers,ok,2026-10-21,yes,yes,yes,,
+B3-046,https://www.walmart.com/help/article/walmart-com-terms-of-use/3b75080af40340d6bbd596f116fae5a0,ok,2026-09-21 (last updated),yes,yes,yes,,
+B3-047,https://www.walmart.com/robots.txt,ok,n/a,yes,n/a,yes,,
+B3-048,https://www.whathifi.com/news/amazon-alexa-now-supports-music-streaming-deezer,ok,2018-03-06,yes,no (entry says undated),yes,"Entry calls it undated, but page is dated 6 Mar 2018.",What Hi-Fi? (6 Mar 2018)
+B3-049,https://www.wypr.org/2026-08-12/substacks-new-ai-detection-feature-has-divided-its-community,ok,2026-08-12,yes,yes,yes,,
+B3-050,https://help.x.com/en/using-x/automated-account-labels,ok,no date on page,yes,n/a (entry gives read dates only),yes,,
+B3-051,https://help.x.com/en/rules-and-policies/x-automation,ok,2026-04 (last updated),yes,yes,yes,,
+B3-052,https://www.youtube.com/t/terms,blocked,"2023-12-15 (US version, verified via youtube.com/static?gl=US&template=terms)",yes,yes,yes,"Link could not be fetched (robots-disallowed); /t/terms serves a region-dependent version, so the cited US text is not stably reachable from this URL.",https://www.youtube.com/static?gl=US&template=terms
+B3-053,https://developers.google.com/youtube/terms/developer-policies,ok,2026-11-06 (page footer 'Last updated'),yes,no,partly,"Page footer now shows 6 Nov 2026, not 15 Oct 2026 (footer is a site build date; revision history lists no 2026 policy changes besides the May/Jun derived-metrics doc); section III.F.2 is 'Branding' (under III.F User Experience), while scraping is III.E.6 and automated access III.I.14, so check the cited section number.",Cite as 'YouTube API Services Developer Policies (read 18/19 Oct 2026)' and verify section number (III.E.6 scraping; III.I.14 non-API access).
+B3-054,https://support.google.com/youtube/answer/14328491,ok,no date on page,yes,n/a (entry gives read date only),partly,"Page title is now 'Disclosing use of GenAI content', not 'Disclosing altered or synthetic content'.",YouTube Help: 'Disclosing use of GenAI content' (title changed since read date)
+B3-055,https://support.google.com/youtube/answer/15509945,ok,no date on page,yes,n/a (entry gives read date only),yes,,

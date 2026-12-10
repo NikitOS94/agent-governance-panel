@@ -1,0 +1,58 @@
+id,url,status,page_date,match_outlet,match_date,match_subject,problem,suggested_fix
+B2-001,https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/,redirect,not verified (search: 21 Jul 2026 via TechCrunch coverage),yes,unclear,yes,"HTTPS URL returns 302 to the http:// version and the fetcher could not follow it; page exists per search (title 'Deezer: AI music has surpassed 50% of new music uploads for the first time'), but its date could not be read.",Optionally cite http://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/ (final URL); date 21 Jul 2026 is consistent with same-day press coverage.
+B2-002,https://newsroom-deezer.com/2026/01/deezer-confirms-demonetization-of-ai-music/,redirect,not verified (URL path 2026/01),yes,unclear,yes,HTTPS URL returns 302 to the http:// version and the fetcher could not follow it; page exists per search (title 'Deezer confirms demonetization of up to 85% of AI-music streams due to fraud and moves to sell AI-detection Technology').,Optionally cite the http:// final URL; consider fuller title mentioning 'up to 85% of AI-music streams'.
+B2-003,https://www.deezer.com/robots.txt,ok,no date in file,yes,n/a,yes,,
+B2-004,https://digiday.com/media/the-net-is-tightening-on-ai-scraping-annotated-qa-with-financial-times-head-of-global-public-policy-and-platform-strategy/,ok,12 Jan 2026 (modified 22 Oct 2026),yes,yes,yes,,
+B2-005,https://www.digit.in/news/apps/made-on-youtube-2025-veo-3-fast-in-shorts-ask-studio-and-other-updates.html,ok,17 Sep 2025,yes,yes,yes,,
+B2-006,https://www.digitalcommerce360.com/2025/10/14/walmart-openai-partnership-chatgpt/,ok,14 Oct 2025 (updated 27 Feb 2026),yes,yes,yes,,
+B2-007,https://www.digitalcommerce360.com/2026/01/15/etsy-selling-through-google-ai-mode-gemini/,ok,15 Jan 2026 (updated 19 Jan 2026),yes,yes,yes,,
+B2-008,https://www.digitalcommerce360.com/2025/10/31/ebay-agentic-ai-commerce-openai/,ok,31 Oct 2025 (updated 29 Jan 2026),yes,yes,yes,,
+B2-009,https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259,ok,effective 28 Jun 2026,yes,yes,yes,,
+B2-010,https://www.ebay.com/robots.txt,ok,version line 'v30.2_COM_August_2026',yes,yes,yes,,
+B2-011,https://ecommerce-platforms.com/articles/shopify-agentic-plan,ok,29 Jul 2026,yes,yes,yes,,
+B2-012,https://eduyush.com/robots.txt,ok,no date in file,yes,n/a,yes,,
+B2-013,https://engadget.com/search-engines-that-dont-pay-up-cant-index-reddit-content-172949170.html,ok,24 Jul 2024,yes,yes,yes,,Optional: use www.engadget.com host; full date 24 Jul 2024.
+B2-014,https://www.etsy.com/legal/creativity,blocked,not verified,unclear,unclear,unclear,"Etsy returned a client error to the fetcher; search shows the URL exists (title 'Our House Rules'), but the 10 Jun 2025 'last updated' date and the policy name could not be verified.",
+B2-015,https://www.etsy.com/robots.txt,ok,no date in file,yes,n/a,yes,,
+B2-016,https://everything-pr.com/linkedin-ai-features-2026-hiring-assistant-copilot-and-the-algorithm,ok,15 Jun 2026 (updated 22 Oct 2026),yes,yes,yes,,
+B2-017,https://www.eweek.com/news/bbc-legal-notice-perplexity-ai-copyright-infringement/,ok,20 Jun 2025,yes,yes,yes,,
+B2-018,https://www.eweek.com/artificial-intelligence/reddit-sues-perplexity/,blocked,24 Oct 2025 (from same article at /news/ path),yes,yes,yes,The listed URL returned a client error to the fetcher (search still indexes it); the same eWeek article 'Reddit Sues Perplexity for Scraping Its Data' (24 Oct 2025) loads at https://www.eweek.com/news/reddit-sues-perplexity/ and covers the licensing and litigation history.,Consider https://www.eweek.com/news/reddit-sues-perplexity/ if the /artificial-intelligence/ path stays unreachable.
+B2-019,https://www.forrester.com/blogs/power-couple-openai-amazon-may-have-just-won-consumer-agentic-commerce,ok,17 Mar 2026,yes,yes,partly,"Entry gives only the year; the post (Emily Pfeiffer) is dated 17 Mar 2026 and is about the OpenAI-Amazon alliance after the Shopify-OpenAI deal fell apart, not specifically the Amazon investment.","Forrester (17 Mar 2026), E. Pfeiffer, 'Power Couple OpenAI + Amazon May Have Just Won Consumer Agentic Commerce'."
+B2-020,https://www.fortune.com/2026/01/26/meta-abruptly-halts-teen-access-ai-characters/,ok,26 Jan 2026,yes,yes,yes,,
+B2-021,https://www.fortune.com/2024/10/03/bytedance-tiktok-bytespider-scraper-bot,ok,3 Oct 2024,yes,yes,yes,,
+B2-022,https://www.foster.com/duff-on-hospitality-law/travel-tech-trends-perplexitys-booking-leap-airbnb-incentives-ai-powered-planning,ok,31 Mar 2025 (updated 7 Jan 2026),yes,yes,yes,,
+B2-023,https://blog.ericgoldman.org/archives/2024/02/facebook-drops-anti-scraping-lawsuit-against-bright-data-guest-blog-post.htm,ok,28 Feb 2024,partly,yes,yes,"Wrong author: it is a guest post by Kieran McCarthy on Eric Goldman's blog, not by Goldman.","McCarthy, K. (28 Feb 2024). Facebook drops anti-scraping lawsuit against Bright Data (guest post, Technology & Marketing Law Blog)."
+B2-024,https://ai.google.dev/gemini-api/docs/grounding/search-suggestions,ok,last updated 28 Oct 2026,yes,no,partly,"URL resolves to the general 'Grounding with Google Search' page (canonical https://ai.google.dev/gemini-api/docs/google-search), now dated 28 Oct 2026, not 13 Oct; it has no dedicated Search Suggestions display-requirements section and refers to the Terms of Service for those requirements.","Cite canonical URL https://ai.google.dev/gemini-api/docs/google-search as 'version of 13 Oct 2026, read 18 Oct 2026', and cite the display requirements from the Gemini API Additional Terms (B2-025)."
+B2-025,https://ai.google.dev/gemini-api/terms,ok,effective 23 Mar 2026; last updated 28 Apr 2026,yes,yes,yes,,
+B2-026,https://policies.google.com/terms,ok,effective 30 Jul 2026,yes,yes,yes,,
+B2-027,https://developers.google.com/search/docs/essentials/spam-policies,ok,last updated 23 Nov 2026,yes,no,yes,"Page has been updated since coding: it now shows last updated 23 Nov 2026, not 28 Aug 2026.","Keep 28 Aug 2026 but add 'read 18 Oct 2026' (version since updated 23 Nov 2026), or re-check against the current version."
+B2-028,https://www.hypebot.com/updated-spotify-terms-mean-you-cant-use-their-data-but-they-can-use-yours/,ok,4 Sep 2025,yes,yes,yes,"Op-ed by Chris Castle; only the Developer Policy is dated 15 May 2025 on the page (User Guidelines carry no date), so the entry wording could be misread as dating all documents 15 May 2025.","Hypebot (4 Sep 2025), C. Castle, 'What updated Spotify Terms mean for Artists, Labels'; Developer Policy effective 15 May 2025."
+B2-029,https://startupmap.iamsterdam.com/news/feed/ebay-bans-ai-shopping-agents-while-sellers-boost-listings-50-with-its-own-ai-tools,ok,Aug 2026 (original Fortune 6 Aug 2026),yes,yes,yes,Aggregator (Dealroom-run I amsterdam feed) rather than the original Fortune article.,"Cite the original Fortune article of 6 Aug 2026 if accessible, keeping the aggregator as fallback."
+B2-030,https://www.inma.org/blogs/product-initiative/post.cfm/the-guardian-makes-a-strategic-push-into-ai-content-licencing,ok,11 Jun 2025,yes,yes,yes,Entry gives only the year.,INMA (11 Jun 2025).
+B2-031,https://inpublishing.co.uk/articles/guardian-blocks-openai-scraper-22269,ok,4 Sep 2023,yes,yes,yes,,
+B2-032,https://itdaily.com/news/business/amazon-completes-50-dollars-billion-investment-in-openai/,ok,4 Aug 2026,yes,yes,yes,,
+B2-033,https://www.itvoice.in/the-bbc-is-preventing-data-scraping-by-openai-but-is-receptive-to-ai-driven-journalism,ok,9 Oct 2023,yes,yes,yes,,
+B2-034,https://www.journalism.co.uk/the-guardian-updates-its-ai-policies-training-trust-and-in-house-tools,ok,5 Mar 2026,yes,yes,yes,,
+B2-035,https://www.law360.co.uk/articles/2446869,paywall,27 Feb 2026,yes,yes,yes,,"Title: 'BBC, FT Want To Strike Licensing Deals With AI Developers' (J. Lennox)."
+B2-036,https://www.leptidigital.fr/e-commerce/tiktok-veut-garder-acheteur-pour-lui-buy-direct-commerce-92139/,ok,7 Oct 2026,yes,yes,yes,,
+B2-037,https://www.linkedin.com/legal/user-agreement,blocked,not verified,unclear,unclear,unclear,LinkedIn disallows the fetcher (robots); effective date 3 Nov 2025 and section 8.2 could not be verified.,
+B2-038,https://www.maginative.com/article/financial-times-strikes-a-content-licensing-deal-with-openai/,ok,29 Apr 2024,yes,yes,yes,,
+B2-039,https://www.medianama.com/2026/03/223-reddit-label-bots-tighten-checks-suspicious-accounts/,ok,26 Mar 2026,yes,yes,yes,,
+B2-040,https://merch.espn.com/robots.txt,ok,no date in file,yes,n/a,yes,,"Current file mentions UCP endpoints and buyer authorization, consistent with the December reading."
+B2-041,https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers/,ok,rate cards updated 15 Oct 2026,yes,yes,yes,,
+B2-042,https://developers.facebook.com/docs/development/terms-and-policies/automated-data-collection/,ok,no date on page,yes,n/a,yes,,
+B2-043,https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/,ok,24 Sep 2026,yes,yes,yes,,
+B2-044,https://mezha.ua/en/2024/12/09/reddit-introduces-its-own-ai-based-search-engine/,ok,9 Dec 2024,yes,yes,yes,,
+B2-045,https://www.technologyreview.com/2025/07/01/1119498/cloudflare-will-now-by-default-block-ai-bots-from-crawling-its-clients-websites/,ok,1 Jul 2025,yes,yes,yes,,
+B2-046,https://www.modernretail.co/technology/amazon-quietly-blocks-more-of-openais-chatgpt-web-crawlers-from-accessing-its-site/,ok,21 Nov 2025,yes,yes,yes,,
+B2-047,https://www.modernretail.co/technology/amazon-ceo-expects-to-find-ways-to-partner-with-third-party-ai-shopping-agents-in-the-future/,ok,31 Oct 2025,yes,yes,yes,,
+B2-048,https://www.modernretail.co/technology/ebay-adds-new-ai-agent-policy-to-its-website/,ok,8 Dec 2025,yes,yes,yes,,
+B2-049,https://www.nbcpalmsprings.com/2025/10/17/spotify-partners-with-major-labels-to-develop-responsible-ai-music-tools,ok,17 Oct 2025,yes,yes,yes,,
+B2-050,https://www.newscaststudio.com/2025/06/27/bbc-begins-public-trials-of-two-generative-ai-news-production-tools,ok,27 Jun 2025,yes,yes,yes,,
+B2-051,https://nohacks.co/blog/amazon-blocked-muse-robots-txt-had-nothing-to-say,ok,22 Sep 2026 (updated 10 Dec 2026),yes,yes,yes,,Page updated 10 Dec 2026; block date 20 Sep 2026 confirmed.
+B2-052,https://novadata.io/resources/news/walmart-google-gemini-universal-commerce-protocol-checkout-july-2026,ok,6 Jul 2026 (Yahoo Finance original 3 Jul 2026),yes,yes,yes,,
+B2-053,https://oecd.ai/en/incidents/2025-11-03-b0a7,ok,3 Nov 2025,yes,yes,yes,,
+B2-054,https://openai.com/index/openai-and-guardian-media-group-launch-content-partnership/,ok,14 Feb 2025,yes,yes,yes,,
+B2-055,https://openai.com/index/content-partnership-with-financial-times/,ok,29 Apr 2024,yes,yes,yes,,
+B2-056,https://www.phocuswire.com/news/online/booking-holdings-earnings-q1-2026,ok,28 Apr 2026,yes,yes,yes,,
+B2-057,https://ppc.land/linkedin-expands-ai-training-to-include-user-data-starting-november-3/,ok,18 Sep 2025,yes,yes,yes,,
