@@ -1,0 +1,33 @@
+cell_id,platform,role,reference,P1,P2,P3,P4,P5,majority,majority_matches_reference
+E01,Cloudflare,overlay,na,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,False
+E02,Financial Times,substitute,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,True
+E03,BBC,overlay,unclear,block,unclear,unclear,open,unclear,unclear,True
+E04,Amazon,overlay,unclear,open,admit_on_terms,unclear,admit_on_terms,unclear,admit_on_terms,False
+E05,X,substitute,block,admit_on_terms,block,block,block,block,block,True
+E06,Deezer,overlay,unclear,block,unclear,unclear,open,unclear,unclear,True
+E07,Deezer,proxy,unclear,block,unclear,unclear,block,unclear,unclear,True
+E08,Booking.com,substitute,block,block,block,block,block,block,block,True
+E09,The Guardian,proxy,block,block,block,block,block,block,block,True
+E10,Amazon,substitute,block,block,block,block,block,block,block,True
+E11,Substack,proxy,unclear,block,block,unclear,unclear,unclear,unclear,True
+E12,Walmart,synthetic_participant,unclear,unclear,unclear,unclear,unclear,unclear,unclear,True
+E13,Shopify,substitute,tolerate,tolerate,tolerate,tolerate,block,block,tolerate,True
+E14,eBay,overlay,admit_on_terms,block,unclear,unclear,admit_on_terms,admit_on_terms,unclear,False
+E15,Meta,proxy,block,block,block,admit_on_terms,admit_on_terms,block,block,True
+E16,LinkedIn,overlay,unclear,admit_on_terms,unclear,admit_on_terms,unclear,unclear,unclear,True
+E17,Deezer,substitute,block,block,unclear,block,block,unclear,block,True
+E18,Spotify,synthetic_participant,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,True
+E19,Substack,substitute,block,block,block,block,block,unclear,block,True
+E20,BBC,proxy,unclear,unclear,block,unclear,unclear,unclear,unclear,True
+E21,Shopify,synthetic_participant,unclear,unclear,block,unclear,unclear,unclear,unclear,True
+E22,Financial Times,synthetic_participant,na,unclear,unclear,unclear,unclear,unclear,unclear,False
+E23,Google Search,proxy,block,block,block,block,block,block,block,True
+E24,Meta,synthetic_participant,admit_on_terms,admit_on_terms,admit_on_terms,block,admit_on_terms,block,admit_on_terms,True
+E25,Substack,overlay,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,True
+E26,Meta,overlay,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,True
+E27,The Guardian,synthetic_participant,na,block,block,unclear,block,unclear,block,False
+E28,BBC,synthetic_participant,na,unclear,unclear,unclear,unclear,unclear,unclear,False
+E29,Reddit,proxy,unclear,admit_on_terms,block,admit_on_terms,admit_on_terms,block,admit_on_terms,False
+E30,eBay,substitute,block,block,block,block,block,block,block,True
+E31,Etsy,proxy,unclear,unclear,unclear,unclear,unclear,unclear,unclear,True
+E32,Cloudflare,synthetic_participant,na,admit_on_terms,admit_on_terms,admit_on_terms,admit_on_terms,unclear,admit_on_terms,False
