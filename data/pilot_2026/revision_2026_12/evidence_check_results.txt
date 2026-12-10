@@ -1,9 +1,9 @@
 role,block,tolerate,admit_on_terms,open,coded,of_all_coded
-proxy,12,0,2,0,14,14
-overlay,0,0,6,4,10,14
-synthetic_participant,2,0,9,0,11,13
+proxy,13,0,2,0,15,15
+overlay,0,0,8,4,12,16
+synthetic_participant,3,0,10,0,13,15
 substitute,13,1,2,0,16,20
-primary-backed,51,of,61
+primary-backed,56,of,66
 secondary: Etsy overlay techcrunch.com
 secondary: Booking.com overlay www.phocuswire.com
 secondary: Reddit substitute www.shopifreaks.com
