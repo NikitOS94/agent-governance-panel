@@ -1,0 +1,5 @@
+variable,level,alpha,ci_low,ci_high,agreement,n
+permission,nominal,0.62,0.48,0.74,0.700,80
+permission,ordinal,0.91,0.80,0.98,0.700,40
+monetisation,nominal,0.22,0.03,0.40,0.625,80
+instrument,nominal,0.53,0.38,0.67,0.650,80

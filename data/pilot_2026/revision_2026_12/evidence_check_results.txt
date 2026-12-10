@@ -1,0 +1,16 @@
+role,block,tolerate,admit_on_terms,open,coded,of_all_coded
+proxy,12,0,2,0,14,14
+overlay,0,0,6,4,10,14
+synthetic_participant,2,0,9,0,11,13
+substitute,13,1,2,0,16,20
+primary-backed,51,of,61
+secondary: Etsy overlay techcrunch.com
+secondary: Booking.com overlay www.phocuswire.com
+secondary: Reddit substitute www.shopifreaks.com
+secondary: LinkedIn substitute news.bloomberglaw.com
+secondary: X substitute conductatlas.com
+secondary: TikTok overlay www.thekeyword.co
+secondary: Spotify overlay dailynews.co.za
+secondary: Spotify synthetic_participant www.aa.com.tr
+secondary: Substack synthetic_participant www.wypr.org
+secondary: The Guardian substitute www.inma.org
