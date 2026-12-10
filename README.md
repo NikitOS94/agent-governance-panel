@@ -157,7 +157,7 @@ are mapped to the ids in `platforms.yaml`. Role and value spellings such as
 agp/            package (http, config, wayback, ota, robots, diff, schema, reliability, collect)
 tests/          offline pytest suite with fixtures
 examples/       example coded sheet and synthetic coder sheets
-data/pilot_2026/ pilot data: codebooks, two coding passes, adjudicated and verified data
+data/pilot_2026/ pilot data: codebooks, coding passes, adjudicated, verified and revised data
 platforms.yaml  platforms and URLs tracked
 coding_template.csv
 ```
@@ -174,6 +174,12 @@ coding_template.csv
   and every flagged passage needs a human decision.
 
 ## Citation
+
+Please cite the working paper and, for the code and data, this repository (`CITATION.cff` gives both):
+
+> Zhuchkov, N. (2026). Seats and interfaces: a typology of AI agent roles and how
+> digital platforms govern them. Evidence from a pilot of 20 platforms. SSRN Working
+> Paper 7767958 (revised December 2026). https://doi.org/10.2139/ssrn.7767958
 
 > Zhuchkov, N. (2026). *agent-governance-panel: data collection and coding tools
 > for a panel of platform governance of AI agents* (Version 0.1.0) [Computer
@@ -214,9 +220,14 @@ The passes disagreed on at least one variable in 45 of the 80 cells, giving 82 v
 python -m agp.reliability data/pilot_2026/coder1.csv data/pilot_2026/coder2.csv --var permission monetisation instrument
 ```
 
-### Headline counts (from `consensus.csv`, proxy role)
+### Headline counts (proxy role)
 
-- 17 of the 20 platforms run their own agent in the proxy role.
-- 9 platforms block outside proxy agents, and all 9 run their own.
+- 17 of the 20 platforms run their own agent in the proxy role (both versions).
+- October 2026 (`consensus.csv`): 9 platforms block outside proxy agents, and all 9 run their own.
+- December 2026 revision (`revision_2026_12/consensus_revised_2026-12.csv`): 12 platforms block outside proxy agents, and 11 of the 12 run their own.
+
+### December 2026 revision
+
+`revision_2026_12/` accompanies version 2 of the working paper. It holds the revised data (nine cells recoded, archived copies of the main primary documents), codebook version 2.1, two blind coding passes by LLM agents with their reliability results (permission: 66.7% and 83.3% agreement; nominal α 0.53 and 0.77), bootstrap intervals for the version 1 passes, three sensitivity checks, the link and claim audits, the figures and a log of every change. See its README.
 
 The main study will add an independent human second coder, and full coding of the larger panel will begin only once Krippendorff's α reaches at least 0.70.
