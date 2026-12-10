@@ -1,0 +1,17 @@
+comparison,variable,level,cells,agreement,alpha,ci_low,ci_high
+before_adjudication/all,permission,nominal,24,0.833,0.77,0.53,0.94
+before_adjudication/all,permission,ordinal,21,0.833,0.74,0.38,0.96
+before_adjudication/all,monetisation,nominal,24,0.792,0.69,0.43,0.90
+before_adjudication/all,instrument,nominal,24,0.750,0.69,0.42,0.89
+before_adjudication/without_primed,permission,nominal,24,0.833,0.77,0.52,0.94
+before_adjudication/without_primed,permission,ordinal,21,0.833,0.74,0.36,0.96
+before_adjudication/without_primed,monetisation,nominal,24,0.792,0.69,0.43,0.92
+before_adjudication/without_primed,instrument,nominal,24,0.750,0.69,0.43,0.89
+after_adjudication/all,permission,nominal,24,0.917,0.88,0.70,1.00
+after_adjudication/all,permission,ordinal,21,0.917,0.92,0.74,1.00
+after_adjudication/all,monetisation,nominal,24,0.833,0.75,0.51,0.94
+after_adjudication/all,instrument,nominal,24,0.792,0.74,0.50,0.90
+after_adjudication/without_primed,permission,nominal,24,0.917,0.88,0.70,1.00
+after_adjudication/without_primed,permission,ordinal,21,0.917,0.92,0.75,1.00
+after_adjudication/without_primed,monetisation,nominal,24,0.833,0.75,0.51,0.94
+after_adjudication/without_primed,instrument,nominal,24,0.792,0.74,0.49,0.94
