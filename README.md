@@ -185,7 +185,7 @@ Please cite the working paper and, for the code and data, this repository (`CITA
 > for a panel of platform governance of AI agents* (Version 0.1.0) [Computer
 > software]. https://github.com/NikitOS94/agent-governance-panel
 
-A DOI will be added when a release is archived.
+Archived at Zenodo: release v0.2.0, https://doi.org/10.5281/zenodo.25072564 (all versions: https://doi.org/10.5281/zenodo.25072563).
 
 Krippendorff, K. (2011). *Computing Krippendorff's Alpha-Reliability*.
 Annenberg School for Communication, University of Pennsylvania.

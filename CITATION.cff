@@ -7,6 +7,8 @@ authors:
     given-names: Nikita
     orcid: "https://orcid.org/0009-0003-9907-2900"
 license: MIT
+doi: "10.5281/zenodo.25072563"
+version: "0.2.0"
 repository-code: "https://github.com/NikitOS94/agent-governance-panel"
 date-released: 2026-12-11
 keywords:
