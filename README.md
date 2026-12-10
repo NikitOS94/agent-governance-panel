@@ -182,10 +182,10 @@ Please cite the working paper and, for the code and data, this repository (`CITA
 > Paper 7767958 (revised December 2026). https://doi.org/10.2139/ssrn.7767958
 
 > Zhuchkov, N. (2026). *agent-governance-panel: data collection and coding tools
-> for a panel of platform governance of AI agents* (Version 0.1.0) [Computer
+> for a panel of platform governance of AI agents* (Version 0.3.0) [Computer
 > software]. https://github.com/NikitOS94/agent-governance-panel
 
-Archived at Zenodo: release v0.2.0, https://doi.org/10.5281/zenodo.25072564 (all versions: https://doi.org/10.5281/zenodo.25072563).
+Archived at Zenodo (all versions: https://doi.org/10.5281/zenodo.25072563; release v0.2.0: https://doi.org/10.5281/zenodo.25072564).
 
 Krippendorff, K. (2011). *Computing Krippendorff's Alpha-Reliability*.
 Annenberg School for Communication, University of Pennsylvania.
@@ -224,10 +224,10 @@ python -m agp.reliability data/pilot_2026/coder1.csv data/pilot_2026/coder2.csv 
 
 - 17 of the 20 platforms run their own agent in the proxy role (both versions).
 - October 2026 (`consensus.csv`): 9 platforms block outside proxy agents, and all 9 run their own.
-- December 2026 revision (`revision_2026_12/consensus_revised_2026-12.csv`): 12 platforms block outside proxy agents, and 11 of the 12 run their own.
+- December 2026 revision (`revision_2026_12/consensus_revised_2026-12.csv`): 13 platforms block outside proxy agents, and 12 of the 13 run their own.
 
 ### December 2026 revision
 
-`revision_2026_12/` accompanies version 2 of the working paper. It holds the revised data (nine cells recoded, archived copies of the main primary documents), codebook version 2.1, two blind coding passes by LLM agents with their reliability results (permission: 66.7% and 83.3% agreement; nominal α 0.53 and 0.77), bootstrap intervals for the version 1 passes, three sensitivity checks, the link and claim audits, the figures and a log of every change. See its README.
+`revision_2026_12/` accompanies version 2 of the working paper. It holds the revised data (16 cells recoded, archived copies of the main primary documents), codebook version 2.1, two blind coding passes by LLM agents with their reliability results (permission: 66.7% and 83.3% agreement; nominal α 0.53 and 0.77), a panel of five blind LLM persona coders on the remaining 32 cells (permission: nominal α 0.53 among the personas, 75% agreement between their majority and the data), bootstrap intervals for the version 1 passes, three sensitivity checks, the link and claim audits, the figures and a log of every change. See its README.
 
 The main study will add an independent human second coder, and full coding of the larger panel will begin only once Krippendorff's α reaches at least 0.70.
